@@ -7,6 +7,19 @@
       "shares": 1000,
       "price": 150.0,
       "totalValue": 150000,
+      "transactionDate": "2026-11-30",
+      "filingDate": "2026-11-30",
+      "transactionCode": "P",
+      "transactionDescription": "Open market purchase",
+      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=4&dateb=&owner=include&count=100"
+    },
+    {
+      "symbol": "AAPL",
+      "type": "BUY",
+      "name": "Insider Name",
+      "shares": 1000,
+      "price": 150.0,
+      "totalValue": 150000,
       "transactionDate": "2026-11-25",
       "filingDate": "2026-11-25",
       "transactionCode": "P",
@@ -8792,10 +8805,10 @@
     }
   ],
   "stats": {
-    "totalAlerts": 573,
-    "buys": 274,
+    "totalAlerts": 574,
+    "buys": 275,
     "sells": 299,
-    "totalValue": 1189842240.4638
+    "totalValue": 1189992240.4638
   },
-  "lastUpdated": "2026-11-26T03:20:38.761890"
+  "lastUpdated": "2026-12-01T03:24:46.339278"
 }
