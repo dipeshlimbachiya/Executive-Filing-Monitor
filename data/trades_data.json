@@ -1,6 +1,19 @@
 {
   "trades": [
     {
+      "symbol": "TSLA",
+      "type": "BUY",
+      "name": "Insider Name",
+      "shares": 1000,
+      "price": 150.0,
+      "totalValue": 150000,
+      "transactionDate": "2026-12-15",
+      "filingDate": "2026-12-15",
+      "transactionCode": "P",
+      "transactionDescription": "Open market purchase",
+      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TSLA&type=4&dateb=&owner=include&count=100"
+    },
+    {
       "symbol": "NVDA",
       "type": "BUY",
       "name": "Insider Name",
@@ -9000,10 +9013,10 @@
     }
   ],
   "stats": {
-    "totalAlerts": 589,
-    "buys": 290,
+    "totalAlerts": 590,
+    "buys": 291,
     "sells": 299,
-    "totalValue": 1192242240.4638
+    "totalValue": 1192392240.4638
   },
-  "lastUpdated": "2026-12-12T06:57:15.303497"
+  "lastUpdated": "2026-12-16T06:54:52.422377"
 }
