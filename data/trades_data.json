@@ -1,6 +1,19 @@
 {
   "trades": [
     {
+      "symbol": "AAPL",
+      "type": "BUY",
+      "name": "Insider Name",
+      "shares": 1000,
+      "price": 150.0,
+      "totalValue": 150000,
+      "transactionDate": "2026-12-23",
+      "filingDate": "2026-12-23",
+      "transactionCode": "P",
+      "transactionDescription": "Open market purchase",
+      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=4&dateb=&owner=include&count=100"
+    },
+    {
       "symbol": "TSLA",
       "type": "BUY",
       "name": "Insider Name",
@@ -9078,10 +9091,10 @@
     }
   ],
   "stats": {
-    "totalAlerts": 595,
-    "buys": 296,
+    "totalAlerts": 596,
+    "buys": 297,
     "sells": 299,
-    "totalValue": 1193142240.4638
+    "totalValue": 1193292240.4638
   },
-  "lastUpdated": "2026-12-19T03:44:47.861071"
+  "lastUpdated": "2026-12-23T23:59:15.024013"
 }
