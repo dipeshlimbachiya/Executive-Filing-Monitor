@@ -1,6 +1,19 @@
 {
   "trades": [
     {
+      "symbol": "AAPL",
+      "type": "BUY",
+      "name": "Insider Name",
+      "shares": 1000,
+      "price": 150.0,
+      "totalValue": 150000,
+      "transactionDate": "2026-12-30",
+      "filingDate": "2026-12-30",
+      "transactionCode": "P",
+      "transactionDescription": "Open market purchase",
+      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AAPL&type=4&dateb=&owner=include&count=100"
+    },
+    {
       "symbol": "NVDA",
       "type": "BUY",
       "name": "Insider Name",
@@ -9117,10 +9130,10 @@
     }
   ],
   "stats": {
-    "totalAlerts": 598,
-    "buys": 299,
+    "totalAlerts": 599,
+    "buys": 300,
     "sells": 299,
-    "totalValue": 1193592240.4638
+    "totalValue": 1193742240.4638
   },
-  "lastUpdated": "2026-12-28T23:41:04.929780"
+  "lastUpdated": "2026-12-31T01:28:53.412625"
 }
